@@ -1,0 +1,26 @@
+Tic-Tac-Toe 🎮
+A Python Tic-Tac-Toe game with Player vs Player and Player vs Computer modes.
+
+Features:
+
+Player vs Player
+Player vs Computer
+Choose X or O
+Winner and draw detection
+Input validation
+Computer opponent using the Minimax algorithm
+
+How to Run:
+Make sure Python is installed, then run:
+python tic_tac_toe.py
+Follow the instructions in the terminal.
+
+Built With:
+
+Python
+Functions
+Lists
+Loops
+Conditional statements
+Recursion
+Minimax
